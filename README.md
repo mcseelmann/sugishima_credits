@@ -109,6 +109,12 @@ Many parts are offered under several licenses. We use each part **only** under [
 
 Maps, buildings, furniture and props: *Japan Collection* by [GuttyKreum](https://guttykreum.itch.io/japanese-town), used under a purchased commercial license.
 
+## Insects and fish
+
+Insects, fish, crabs and other catches in the nature book and the catching minigames: *Pixel Gnome's Bug Pack* and *Pixel Gnome's Fishing Pack* by [Pixel Gnome](https://pixelgnome.itch.io) ([bugs](https://pixelgnome.itch.io/bugs), [fish](https://pixelgnome.itch.io/fish)), used under a purchased license.
+
+**Changes we made:** outlines recolored to our palette and some species recolored from related shapes.
+
 ---
 
-Last updated: 2026-11-13
+Last updated: 2026-12-12
