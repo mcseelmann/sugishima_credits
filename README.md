@@ -104,6 +104,11 @@ Many parts are offered under several licenses. We use each part **only** under [
 | `torso/clothes/longsleeve/longsleeve2_cardigan/teen/` | Eliza Wyatt (ElizaWy), JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax) | [OGA-BY 3.0](https://static.opengameart.org/OGA-BY-3.0.txt) | [1](http://opengameart.org/content/lpc-revised-character-basics) [2](https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing) [3](https://opengameart.org/content/lpc-expanded-sit-run-jump-more) [4](https://opengameart.org/content/lpc-expanded-simple-shirts) |
 | `torso/clothes/longsleeve/longsleeve2_cardigan/female/` | Eliza Wyatt (ElizaWy), JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax) | [OGA-BY 3.0](https://static.opengameart.org/OGA-BY-3.0.txt) | [1](http://opengameart.org/content/lpc-revised-character-basics) [2](https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing) [3](https://opengameart.org/content/lpc-expanded-sit-run-jump-more) [4](https://opengameart.org/content/lpc-expanded-simple-shirts) |
 | `torso/clothes/longsleeve/longsleeve2_polo/male/` | Eliza Wyatt (ElizaWy), JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax) | [OGA-BY 3.0](https://static.opengameart.org/OGA-BY-3.0.txt) | [1](http://opengameart.org/content/lpc-revised-character-basics) [2](https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing) [3](https://opengameart.org/content/lpc-expanded-sit-run-jump-more) [4](https://opengameart.org/content/lpc-expanded-simple-shirts) |
+| `torso/waist/obi/male/`<br>*white variant* | JaidynReiman | [OGA-BY 3.0](https://static.opengameart.org/OGA-BY-3.0.txt) | [1](https://opengameart.org/content/lpc-kimono-relm) |
+| `torso/clothes/sleeveless/sleeveless2_scoop/teen/` | Eliza Wyatt (ElizaWy), JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax) | [OGA-BY 3.0](https://static.opengameart.org/OGA-BY-3.0.txt) | [1](http://opengameart.org/content/lpc-revised-character-basics) [2](https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing) [3](https://opengameart.org/content/lpc-expanded-sit-run-jump-more) [4](https://opengameart.org/content/lpc-expanded-simple-shirts) |
+| `torso/clothes/longsleeve/longsleeve2_scoop/teen/` | Eliza Wyatt (ElizaWy), JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax) | [OGA-BY 3.0](https://static.opengameart.org/OGA-BY-3.0.txt) | [1](http://opengameart.org/content/lpc-revised-character-basics) [2](https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing) [3](https://opengameart.org/content/lpc-expanded-sit-run-jump-more) [4](https://opengameart.org/content/lpc-expanded-simple-shirts) |
+| `torso/clothes/shortsleeve/tshirt_vneck/teen/` | Eliza Wyatt (ElizaWy), JaidynReiman, Stephen Challener (Redshrike), Johannes Sjölund (wulax) | [OGA-BY 3.0](https://static.opengameart.org/OGA-BY-3.0.txt) | [1](https://opengameart.org/content/lpc-revised-character-basics) [2](https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing) [3](https://opengameart.org/content/lpc-expanded-sit-run-jump-more) [4](https://opengameart.org/content/lpc-expanded-simple-shirts) |
+| `torso/aprons/overalls/teen/`<br>*blue variant* | Eliza Wyatt (ElizaWy), bluecarrot16, JaidynReiman | [OGA-BY 3.0](https://static.opengameart.org/OGA-BY-3.0.txt) | [1](https://opengameart.org/content/lpc-revised-character-basics) [2](http://opengameart.org/content/lpc-clothing-updates) |
 
 ## Environment art
 
@@ -114,6 +119,12 @@ Maps, buildings, furniture and props: *Japan Collection* by [GuttyKreum](https:/
 Insects, fish, crabs and other catches in the nature book and the catching minigames: *Pixel Gnome's Bug Pack* and *Pixel Gnome's Fishing Pack* by [Pixel Gnome](https://pixelgnome.itch.io) ([bugs](https://pixelgnome.itch.io/bugs), [fish](https://pixelgnome.itch.io/fish)), used under a purchased license.
 
 **Changes we made:** outlines recolored to our palette and some species recolored from related shapes.
+
+## Emotes
+
+Emote bubbles above chatting characters: *Emotes Pack* by [Kenney](https://www.kenney.nl) ([source](https://opengameart.org/content/emotes-pack)), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+**Changes we made:** bubble white recolored to our paper tone, dark outline added.
 
 ---
 
